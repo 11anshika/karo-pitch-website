@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Startups — Karo Pitch</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/explore.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav>
+  <a href="index.html" class="nav-logo">Karo<span>Pitch</span></a>
+  <a href="index.html" class="back-btn">← Back to Home</a>
+</nav>
+
+<!-- ══ HERO ══ -->
+<div class="page-hero">
+  <div class="badge">🌟 500+ Startups & Counting</div>
+  <h1>Discover <span>Startups</span><br>from Bharat</h1>
+  <p class="hero-sub">
+    Browse early-stage companies that have pitched on Karo Pitch — each one a bold bet on India's future.
+  </p>
+</div>
+
+<!-- ══ STATS BAR ══ -->
+<div class="stats-bar">
+  <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Startups Listed</div></div>
+  <div class="stat"><div class="stat-n">₹120Cr+</div><div class="stat-l">Funding Raised</div></div>
+  <div class="stat"><div class="stat-n">22</div><div class="stat-l">States Represented</div></div>
+  <div class="stat"><div class="stat-n">80+</div><div class="stat-l">Investors on Platform</div></div>
+</div>
+
+<!-- ══ FILTER BAR ══ -->
+<div class="filter-bar">
+  <span class="filter-label">Filter:</span>
+  <button class="filter-btn active"  onclick="filter('All', this)">All</button>
+  <button class="filter-btn" onclick="filter('D2C', this)">D2C</button>
+  <button class="filter-btn" onclick="filter('SaaS', this)">SaaS</button>
+  <button class="filter-btn" onclick="filter('MSME', this)">MSME</button>
+  <button class="filter-btn" onclick="filter('HealthTech', this)">HealthTech</button>
+  <button class="filter-btn" onclick="filter('AgriTech', this)">AgriTech</button>
+  <button class="filter-btn" onclick="filter('CleanTech', this)">CleanTech</button>
+  <div class="search-wrap">
+    <input type="text" placeholder="Search startups..." oninput="searchStartups(this.value)">
+  </div>
+</div>
+
+<!-- ══ STARTUPS GRID ══ -->
+<div class="startups-container">
+  <div class="startups-grid" id="grid"></div>
+  <div class="no-results" id="noResults">
+    <div class="icon">🔍</div>
+    <p>No startups found. Try a different filter.</p>
+  </div>
+  <div class="pagination">
+    <button class="page-btn active">1</button>
+    <button class="page-btn">2</button>
+    <button class="page-btn">3</button>
+    <button class="page-btn">→</button>
+  </div>
+</div>
+
+<!-- ══ MODAL ══ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal">
+    <div class="modal-top">
+      <button class="modal-close" onclick="closeModalDirect()">✕</button>
+      <div class="modal-logo" id="m-logo"></div>
+      <div id="m-cat" class="startup-cat"></div>
+      <h2 id="m-name"></h2>
+      <div class="modal-meta" id="m-meta"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section">
+        <h4>About the Startup</h4>
+        <p id="m-about"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Problem & Solution</h4>
+        <p id="m-problem"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Traction</h4>
+        <div class="traction-grid" id="m-traction"></div>
+      </div>
+      <div class="modal-cta">
+        <a href="apply.html" class="btn-primary">Apply to Pitch Like This →</a>
+        <button class="btn-ghost" onclick="closeModalDirect()">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══ -->
+<footer>
+  <div class="footer-logo">Karo<span>Pitch</span></div>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="apply.html">Apply to Pitch</a>
+    <a href="mailto:business@karostartup.com">Contact Us</a>
+    <a href="https://karostartup.com" target="_blank">KaroStartup</a>
+  </div>
+  <div class="footer-copy">© 2025 KaroStartup. All rights reserved.</div>
+</footer>
+
+<script src="js/explore.js"></script>
+</body>
+</html>
